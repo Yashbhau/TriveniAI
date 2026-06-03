@@ -1,0 +1,6 @@
+{
+  "name": "triveni-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TriveniAI — talk with Ambedkar, Buddha, and Osho. Backend-proxied, no key for clients."
+}
